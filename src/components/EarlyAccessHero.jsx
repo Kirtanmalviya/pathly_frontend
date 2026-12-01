@@ -47,6 +47,8 @@ export default function EarlyAccessHero({ onSubmit }) {
       setStatus("error");
       setError(err?.message || "Something went wrong. Please try again.");
     }
+
+    setEmail("");
   }
 
   const buttonLabel = {

@@ -1,15 +1,8 @@
 import EarlyAccessHero from "./components/EarlyAccessHero";
 
-// Set VITE_API_URL in .env (e.g. VITE_API_URL=http://localhost:5000) once your Express backend exists.
 const API_URL = import.meta.env.VITE_API_URL;
 
 async function joinEarlyAccess(email) {
-  // Demo mode: no backend yet, so just pretend the request worked.
-  if (!API_URL) {
-    await new Promise((resolve) => setTimeout(resolve, 700));
-    return;
-  }
-
   const res = await fetch(`${API_URL}/api/early-access`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
