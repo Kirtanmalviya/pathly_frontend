@@ -3,7 +3,7 @@ import Robot from "./Robot.jsx";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
-function Logo() {
+export function Logo() {
   return (
     <svg className="brand-logo" viewBox="0 0 48 48" aria-hidden="true">
       <rect width="48" height="48" rx="12" fill="#4f46e5" />
